@@ -4,6 +4,23 @@ Octetly is a native macOS LAN scanner built with SwiftUI and AppKit. It finds ho
 
 Website: https://www.cyberneura.com/app/octetly
 
+![The device list with names, IP addresses, open ports and ping times, and the details of the selected device](docs/images/results.png)
+
+## What it can do
+
+**[See every feature with screenshots →](docs/features.md)**
+
+- **Every device on the network.** IPv4 and IPv6 addresses, MAC address and maker (`Randomized` for a made-up
+  MAC), ping time, DNS / mDNS / SMB names, and SSH, HTTP, HTTPS and VNC ports. Rows appear while the scan runs.
+- **Devices that block ping are still listed**, and the details say how each device was found.
+- **Names through a VPN.** Each device is asked for its `.local` name directly, so names can show up across a
+  router or a VPN.
+- **Your own names and notes**, kept under the MAC address so they follow the device when its IP changes.
+- **Search** by name, address, MAC address or maker at once.
+- **Saved ranges** in CIDR, span or single-address form, up to 65,536 addresses.
+- **Export** the list as CSV or JSON.
+- **Command line.** `octetly lookup` and `octetly search` find addresses and names without opening the window.
+
 ## Install
 
 ```sh
