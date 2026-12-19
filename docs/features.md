@@ -86,11 +86,10 @@ also copy one value from the list with the button that appears when the pointer 
 
 ![The terminal: "octetly lookup example.com 1.1.1.1" prints the addresses of example.com and the name of 1.1.1.1, and "octetly search cloudflare --range 1.1.1.0/29" prints two matching hosts](images/cli.png)
 
-The same app answers two questions without opening the window:
+The same app answers two questions without opening the window. **Octetly → Install Command-Line Tool…** puts the
+`octetly` command in `/usr/local/bin`.
 
 ```sh
-alias octetly=/Applications/Octetly.app/Contents/MacOS/Octetly
-
 octetly lookup nas.example.com            # name → IPv4 and IPv6 addresses
 octetly lookup 10.8.0.23                  # address → names
 octetly search nas --range 10.8.0.0/24    # scan a range and print the hosts whose name, address, MAC or maker has "nas"
